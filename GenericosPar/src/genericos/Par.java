@@ -1,4 +1,4 @@
-package genericos;
+package src.genericos;
 
 public class Par<T,U> {
 	private T componente1;

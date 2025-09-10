@@ -1,42 +1,43 @@
-package introducao;
+package src.introducao;
 
 public class Professor {
-	private String nome;
-	private String matricula;
-	private int cargaHoraria;
 
-	public String getNome() {
-		return nome;
-	}
+    private String nome;
+    private String matricula;
+    private int cargaHoraria;
 
-	public void setNome(String nome) {
-		this.nome = nome;
-	}
+    public String getNome() {
+        return nome;
+    }
 
-	public String getMatricula() {
-		return matricula;
-	}
+    public void setNome(String nome) {
+        this.nome = nome;
+    }
 
-	public void setMatricula(String matricula) {
-		this.matricula = matricula;
-	}
+    public String getMatricula() {
+        return matricula;
+    }
 
-	public int getCargaHoraria() {
-		return cargaHoraria;
-	}
+    public void setMatricula(String matricula) {
+        this.matricula = matricula;
+    }
 
-	public void setCargaHoraria(int cargaHoraria) {
-		this.cargaHoraria = cargaHoraria;
-	}
+    public int getCargaHoraria() {
+        return cargaHoraria;
+    }
 
-	public double getCargaHorariaMensal() {
-		return (cargaHoraria * 4.5);
-	}
+    public void setCargaHoraria(int cargaHoraria) {
+        this.cargaHoraria = cargaHoraria;
+    }
 
-	public Professor(String nome, String matricula, int cargaHoraria) {
-		this.nome = nome;
-		this.matricula = matricula;
-		this.cargaHoraria = cargaHoraria;
-	}
+    public double getCargaHorariaMensal() {
+        return (cargaHoraria * 4.5);
+    }
+
+    public Professor(String nome, String matricula, int cargaHoraria) {
+        this.nome = nome;
+        this.matricula = matricula;
+        this.cargaHoraria = cargaHoraria;
+    }
 
 }

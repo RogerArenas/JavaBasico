@@ -1,4 +1,4 @@
-package introducao;
+package src.introducao;
 
 public class MyBean {
 	private String title;

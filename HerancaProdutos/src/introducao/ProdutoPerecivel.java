@@ -1,14 +1,14 @@
-package introducao;
+package src.introducao;
 
 import java.text.DateFormat;
 import java.util.Date;
 import java.util.GregorianCalendar;
 
-public class ProdutoPerecivel extends Produto {
+public class ProdutoPerecivel {
 	private Date validade;
 
 	public ProdutoPerecivel(String n, double p, int d, int m, int a) {
-		super(n,p);
+		super();
 		GregorianCalendar cal = new GregorianCalendar(a, m-1, d); //Subtrair 1 do valor do mês?
 		validade = cal.getTime();
 	}

@@ -1,4 +1,4 @@
-package geometria;
+package src.geometria;
 
 public class Circulo {
 	public static final double PI = 3.14;

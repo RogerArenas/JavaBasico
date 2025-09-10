@@ -1,6 +1,6 @@
-package introducao;
+package src.introducao;
 
-public class Circulo extends FiguraBidimensional {
+public class Circulo extends FiguraBidimensional{
 	private int raio;
 
 	public Circulo(int x, int y, int r) {

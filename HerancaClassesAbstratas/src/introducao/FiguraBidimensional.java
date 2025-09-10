@@ -1,4 +1,4 @@
-package introducao;
+package src.introducao;
 
 public abstract class FiguraBidimensional {
 	private int centrox;

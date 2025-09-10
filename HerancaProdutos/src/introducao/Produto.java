@@ -1,6 +1,6 @@
-package introducao;
+package src.introducao;
 
-public class Produto {
+public class Produto implements Comparable<Produto>{
 	private String nome;
 	private double preco;
 
@@ -27,5 +27,17 @@ public class Produto {
 		return super.toString()
 		         + "[nome=" + nome + ","
 		         + "preco=" + preco + "]";
+	}
+
+
+	@Override
+	public int compareTo(Produto s) {
+		if (this.preco < s.preco) {
+			return -1;
+		} else if (this.preco > s.preco) {
+			return 1;
+		} else {
+			return 0;
+		}
 	}
 }
